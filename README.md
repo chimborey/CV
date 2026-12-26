@@ -38,7 +38,6 @@ Provisioned a dedicated 10 GB NTFS data partition (Data E:) to isolate user data
 
 <img width="1917" height="978" alt="Screenshot 2026-12-27 011250" src="https://github.com/user-attachments/assets/aeb5af1d-e73a-4cf7-886b-8d1b53e447d6" />
 
-### 📌 Logon Script, NTFS, FSRM
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-27 011317" src="https://github.com/user-attachments/assets/7b99bcaa-d06f-483f-9176-44db7a5ee424" />
 
