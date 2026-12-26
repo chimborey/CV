@@ -18,7 +18,7 @@ This project demonstrates the end-to-end deployment and administration of an ent
 1. Server Roles Deployment (AD DS, DNS, DHCP, File & Storage Services)
 
 Promoted Windows Server 2025 to a Domain Controller with integrated DNS, DHCP Server, and File Server Resource Manager (FSRM).
-📌 [កន្លែងដាក់រូបទី ២៖ រូបផ្ទាំង Server Manager Dashboard បង្ហាញ AD DS, DHCP, DNS]
+📌 ![Server Manager Dashboard](<img width="1917" height="1022" alt="Screenshot 2026-12-27 011351" src="https://github.com/user-attachments/assets/a5cd446d-fa55-4afe-80b9-04b6111e41fd" />)
 
 2. Active Directory Organizational Units (OUs) & Security Groups
 
