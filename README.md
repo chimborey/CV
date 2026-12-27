@@ -21,7 +21,7 @@ Promoted Windows Server 2025 to a Domain Controller with integrated DNS, DHCP Se
 
 ### 📌 AD, DNS, Domain Controller, DHCP, File & Storage Services
 
-<img width="1917" height="1022" alt="Screenshot 2026-12-27 011351" src="https://github.com/user-attachments/assets/ebe43cee-ec5f-48bd-bb57-8e3cdc57871c" />
+<img width="49%" alt="Screenshot 2026-12-27 011351" src="https://github.com/user-attachments/assets/ebe43cee-ec5f-48bd-bb57-8e3cdc57871c" />  <img width="49%" alt="Screenshot 2026-12-27 181912" src="https://github.com/user-attachments/assets/7221642c-dff6-4b38-8dd3-09e89884faf8" />
 
 ## 2. Active Directory Organizational Units (OUs) & Security Groups
 
