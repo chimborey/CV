@@ -19,7 +19,7 @@ This project demonstrates the end-to-end deployment and administration of an ent
 
 Promoted Windows Server 2025 to a Domain Controller with integrated DNS, DHCP Server, and File Server Resource Manager (FSRM).
 
-### 📌 AD, DNS, Domain Controller, DHCP
+### 📌 AD, DNS, Domain Controller, DHCP, File & Storage Services
 
 <img width="1917" height="1022" alt="Screenshot 2026-12-27 011351" src="https://github.com/user-attachments/assets/ebe43cee-ec5f-48bd-bb57-8e3cdc57871c" />
 
@@ -27,7 +27,7 @@ Promoted Windows Server 2025 to a Domain Controller with integrated DNS, DHCP Se
 
 Structured departmental OUs (Networking, IT_Support, Cybersecurity, Full Stack, UXUI, Finance Account, HR_Admin, Sale) and implemented Role-Based Access Control (RBAC) via Security Groups (GRP_IT, GRP_Accounting, GRP_Sales, GRP_Finance_Account).
 
-### 📌 OU, Users, Group, GPO
+### 📌 OU, Users, Group
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-26 172507" src="https://github.com/user-attachments/assets/238f1518-faa1-441b-a1ee-ba4a3a60bf69" />
 
