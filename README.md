@@ -29,23 +29,34 @@ Structured departmental OUs (Networking, IT_Support, Cybersecurity, Full Stack, 
 
 ### 📌 OU, Users, Group
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-26 172507" src="https://github.com/user-attachments/assets/238f1518-faa1-441b-a1ee-ba4a3a60bf69" />
+<img width="49%" alt="Screenshot 2026-12-26 172507" src="https://github.com/user-attachments/assets/238f1518-faa1-441b-a1ee-ba4a3a60bf69" />
+<img width="49%" alt="Screenshot 2026-12-27 183906" src="https://github.com/user-attachments/assets/195b5c10-7a70-410a-8108-22d9112a998a" />
 
 ## 3. Dedicated NTFS Storage & Centralized File Management
 
 Provisioned a dedicated 10 GB NTFS data partition (Data E:) to isolate user data from system files, hosting departmental shares (IT_Share) and hidden Roaming User Profiles (Profiles$) with custom NTFS permissions and inheritance disabled.
-### 📌 Logon Script, NTFS, FSRM
+### 📌 Logon Script, NTFS, FSRM, Drive
 
-<img width="1917" height="978" alt="Screenshot 2026-12-27 011250" src="https://github.com/user-attachments/assets/aeb5af1d-e73a-4cf7-886b-8d1b53e447d6" />
+<img width="49%" alt="Screenshot 2026-12-27 011250" src="https://github.com/user-attachments/assets/aeb5af1d-e73a-4cf7-886b-8d1b53e447d6" />
+<img width="49%" alt="Screenshot 2026-12-27 011317" src="https://github.com/user-attachments/assets/7b99bcaa-d06f-483f-9176-44db7a5ee424" />
 
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-27 011317" src="https://github.com/user-attachments/assets/7b99bcaa-d06f-483f-9176-44db7a5ee424" />
+## 4. Group Policy (GPO), Network Printer Deployment & Advanced NTFS Security
 
-## 4. Group Policy (GPO), FSRM Governance & Remote Administration (RDP)
+• Group Policy Management (GPO): Automated network drive mapping (Drive Z:), enforced desktop restrictions, and blocked unauthorized removable storage (USB Flash Drives) via Removable Storage Access policies.
+• Network Printer Services: Installed Print and Document Services on Windows Server 2025, shared departmental network printers, and deployed printers automatically to client workstations via Group Policy Preferences.
+• Advanced NTFS Security: Configured granular Access Control Lists (ACLs) by disabling permission inheritance and enforcing least-privilege access (Modify for department owners vs. Read-Only for general staff).
+
+#### 📌 GPO, Network Printer & Advanced NTFS Permissions
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/5b3ee0c4-53ad-4e15-a7cc-6613ff27a489" />
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/033ce0cf-2783-44a3-8cf8-98099d30880f" />
+
+## 5. Group Policy (GPO), FSRM Governance & Remote Administration (RDP)
 
 • Group Policy & Scripts: Automated network drive mapping (Drive Z:), deployed .bat logon scripts via NETLOGON, and blocked unauthorized removable storage (USB Flash Drives).
 • FSRM Governance: Enforced a 100 MB folder Disk Quota and File Screening rules blocking .mp4/.mp3 files.
 • Remote Desktop (RDP): Configured Windows Defender Firewall rules to securely manage the Windows 11 Pro workstation (192.168.179.10) remotely from the server.
 ### 📌 Romte Disktop
 
-<img width="1912" height="1043" alt="Screenshot 2026-12-27 010825" src="https://github.com/user-attachments/assets/f5394ed9-999c-4d5a-8507-468b3ccae830" />
+<img width="49%" alt="Screenshot 2026-12-27 010825" src="https://github.com/user-attachments/assets/f5394ed9-999c-4d5a-8507-468b3ccae830" />
+<img width="49%" alt="image" src="https://github.com/user-attachments/assets/75d26643-4bd9-4b80-a39c-89ae7c6435e0" />
