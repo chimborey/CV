@@ -29,8 +29,10 @@ Structured departmental OUs (Networking, IT_Support, Cybersecurity, Full Stack, 
 
 ### 📌 OU, Users, Group
 
-<img width="49%" alt="Screenshot 2026-12-26 172507" src="https://github.com/user-attachments/assets/238f1518-faa1-441b-a1ee-ba4a3a60bf69" />
-<img width="49%" alt="Screenshot 2026-12-27 183906" src="https://github.com/user-attachments/assets/195b5c10-7a70-410a-8108-22d9112a998a" />
+<img width="49%"  alt="image" src="https://github.com/user-attachments/assets/8b51485a-dff0-47ef-8361-df0fab825c2d" />
+<img width="49%"  alt="image" src="https://github.com/user-attachments/assets/5512faee-9947-49f6-8825-051f45ebf13f" />
+
+
 
 ## 3. Dedicated NTFS Storage & Centralized File Management
 
